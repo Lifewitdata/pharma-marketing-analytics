@@ -1,0 +1,485 @@
+campaign_id,product_id,campaign_type,marketing_channel,campaign_start_date,target_segment,country,campaign_end_date,marketing_spend
+CAMP5000,ImmunoLyx,Conference Sponsorship,Email,2025-02-12,Low Prescriber,China,2025-04-09,10840.02
+CAMP5001,NeuroCal,Disease Awareness,Digital Ad,2025-05-24,Non-Prescriber,South Africa,2025-06-26,20276.72
+CAMP5002,CardiaPrime,Digital Detailing,Direct Mail,2024-03-25,Non-Prescriber,Italy,2024-04-17,6505.79
+CAMP5003,CardiaPrime,Product Launch,Sales Rep Visit,2025-07-16,Low Prescriber,USA,2025-08-17,22674.59
+CAMP5004,HemaTrix,Disease Awareness,Email,2025-08-29,Non-Prescriber,Australia,2025-09-23,3820.89
+CAMP5005,HemaTrix,Product Launch,Email,2024-01-09,Low Prescriber,Australia,2024-02-01,3111.91
+CAMP5006,CardiaPrime,Conference Sponsorship,Email,2024-03-29,Key Opinion Leader,Mexico,2024-06-21,16757.47
+CAMP5007,ImmunoLyx,Disease Awareness,Digital Ad,2024-03-29,Medium Prescriber,South Korea,2024-06-06,32653.77
+CAMP5008,OncoVera,Disease Awareness,Conference,2024-08-06,Medium Prescriber,Japan,2024-08-30,33969.69
+CAMP5009,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-12-15,High Prescriber,UK,2025-02-27,31914.79
+CAMP5010,CardiaPrime,Product Launch,digital ad,2025-02-08,Low Prescriber,USA,2025-03-31,23702.97
+CAMP5011,OncoVera,Product Launch,Direct Mail,2024-06-09,Medium Prescriber,South Africa,2024-07-09,5368.33
+CAMP5012,ImmunoLyx,Digital Detailing,Sales Rep Visit,2024-02-12,Low Prescriber,Italy,2024-04-19,37053.99
+CAMP5013,OncoVera,Peer-to-Peer Education,Digital Ad,2025-04-18,Low Prescriber,Saudi Arabia,2025-06-15,19166.13
+CAMP5014,OncoVera,Peer-to-Peer Education,Webinar,2024-09-14,Low Prescriber,USA,2024-10-22,16464.45
+CAMP5015,CardiaPrime,Digital Detailing,Webinar,2024-06-07,Medium Prescriber,China,2024-07-21,10401.98
+CAMP5016,NeuroCal,Peer-to-Peer Education,Digital Ad,2024-05-11,Low Prescriber,Brazil,2024-07-28,47060.91
+CAMP5017,NeuroCal,Peer-to-Peer Education,Sales Rep Visit,2025-07-12,Low Prescriber,South Korea,2025-09-02,37671.81
+CAMP5018,ImmunoLyx,Conference Sponsorship,Email,2025-08-23,Medium Prescriber,Mexico,2025-09-25,7197.38
+CAMP5019,NeuroCal,Disease Awareness,Sales Rep Visit,2024-02-14,Non-Prescriber,Australia,2024-05-10,66305.3
+CAMP5020,HemaTrix,Digital Detailing,Digital Ad,2024-11-16,Medium Prescriber,Canada,2025-01-11,18359.89
+CAMP5021,CardiaPrime,Conference Sponsorship,Direct Mail,2024-07-12,Medium Prescriber,Japan,2024-09-29,20173.4
+CAMP5022,NeuroCal,Conference Sponsorship,Conference,2025-06-01,Low Prescriber,South Africa,2025-06-15,24164.21
+CAMP5023,OncoVera,Conference Sponsorship,Webinar,2024-09-19,High Prescriber,USA,2024-11-26,17875.66
+CAMP5024,NeuroCal,Peer-to-Peer Education,Webinar,2025-03-10,Low Prescriber,Germany,2025-05-13,23665.97
+CAMP5025,CardiaPrime,Digital Detailing,Sales Rep Visit,2025-06-13,Low Prescriber,Mexico,2025-07-01,9757.45
+CAMP5026,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-10-23,Non-Prescriber,USA,2024-11-17,13959.43
+CAMP5027,OncoVera,Peer-to-Peer Education,Email,2025-05-15,Medium Prescriber,China,2025-06-11,6426.08
+CAMP5028,CardiaPrime,Conference Sponsorship,Webinar,2025-09-10,Non-Prescriber,Mexico,2025-11-22,26208.36
+CAMP5029,ImmunoLyx,Product Launch,Conference,2024-03-09,Medium Prescriber,UK,2024-05-01,54080.03
+CAMP5030,ImmunoLyx,Digital Detailing,Conference,2024-01-25,High Prescriber,Canada,2024-02-16,39777.51
+CAMP5031,CardiaPrime,Digital Detailing,Conference,2025-07-21,High Prescriber,Canada,2025-09-14,60840.84
+CAMP5032,CardiaPrime,Conference Sponsorship,Direct Mail,2025-05-27,High Prescriber,UK,2025-07-21,16192.56
+CAMP5033,CardiaPrime,Conference Sponsorship,Sales Rep Visit,2024-07-01,Low Prescriber,China,2024-08-16,35257.58
+CAMP5034,OncoVera,Disease Awareness,Webinar,2024-02-23,High Prescriber,Italy,2024-04-01,16650.16
+CAMP5035,OncoVera,Conference Sponsorship,Digital Ad,2024-03-21,Low Prescriber,South Africa,2024-04-12,11479.05
+CAMP5036,CardiaPrime,Peer-to-Peer Education,Webinar,2024-06-08,Low Prescriber,Australia,2024-08-04,23189.24
+CAMP5037,OncoVera,Conference Sponsorship,Email,2025-01-20,Low Prescriber,South Africa,2025-04-01,15019.27
+CAMP5038,HemaTrix,Digital Detailing,Sales Rep Visit,2025-03-24,Low Prescriber,Saudi Arabia,2025-05-01,21583.3
+CAMP5039,CardiaPrime,Product Launch,Webinar,2024-09-20,Low Prescriber,USA,2024-11-04,13381.41
+CAMP5040,OncoVera,Product Launch,Webinar,2025-09-12,High Prescriber,Mexico,2025-10-17,10494.19
+CAMP5041,ImmunoLyx,Peer-to-Peer Education,Conference,2024-11-04,Medium Prescriber,South Africa,2025-01-11,109871.45
+CAMP5042,CardiaPrime,Product Launch,Direct Mail,2024-02-13,Medium Prescriber,USA,2024-04-27,18717.49
+CAMP5043,CardiaPrime,Conference Sponsorship,Conference,2024-07-19,Low Prescriber,Canada,2024-09-27,103545.76
+CAMP5044,CardiaPrime,Product Launch,Webinar,2024-10-10,Low Prescriber,Italy,2024-12-23,28535.05
+CAMP5045,NeuroCal,Conference Sponsorship,Email,2024-05-26,High Prescriber,France,2024-08-14,17668.98
+CAMP5046,CardiaPrime,Disease Awareness,Webinar,2025-03-15,Low Prescriber,Canada,2025-06-11,35899.27
+CAMP5047,ImmunoLyx,Digital Detailing,Email,2025-02-07,High Prescriber,Spain,2025-02-22,2063.41
+CAMP5048,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-07-02,Low Prescriber,Mexico,2024-09-10,37104.84
+CAMP5049,CardiaPrime,Disease Awareness,Conference,2025-06-30,Low Prescriber,UK,2025-09-24,101454.43
+CAMP5050,HemaTrix,Product Launch,Sales Rep Visit,2024-07-27,Medium Prescriber,Italy,2024-09-11,27517.38
+CAMP5051,OncoVera,Peer-to-Peer Education,Digital Ad,2025-07-28,Low Prescriber,USA,2025-10-12,25096.59
+CAMP5052,ImmunoLyx,Conference Sponsorship,Sales Rep Visit,2024-03-22,Non-Prescriber,UK,2024-04-20,19876.68
+CAMP5053,NeuroCal,Disease Awareness,Sales Rep Visit,2024-09-19,High Prescriber,Germany,2024-10-03,6024.43
+CAMP5054,ImmunoLyx,Digital Detailing,Webinar,2024-02-08,Medium Prescriber,Italy,2024-04-25,22842.86
+CAMP5055,NeuroCal,Digital Detailing,Digital Ad,2024-10-12,Medium Prescriber,China,2025-01-02,45479.72
+CAMP5056,OncoVera,Disease Awareness,Direct Mail,2024-01-23,Medium Prescriber,South Korea,2024-02-22,4907.28
+CAMP5057,NeuroCal,Disease Awareness,Direct Mail,2025-08-18,Medium Prescriber,Canada,2025-10-10,13687.44
+CAMP5058,OncoVera,Disease Awareness,Direct Mail,2025-04-18,Medium Prescriber,Japan,2025-05-02,4191.09
+CAMP5059,ImmunoLyx,Product Launch,Direct Mail,2024-10-29,Key Opinion Leader,Saudi Arabia,2024-11-24,
+CAMP5060,ImmunoLyx,Digital Detailing,Digital Ad,2024-07-24,High Prescriber,Brazil,2024-08-24,16517.63
+CAMP5061,NeuroCal,Digital Detailing,Sales Rep Visit,2025-03-07,Low Prescriber,China,2025-05-27,56456.41
+CAMP5062,HemaTrix,Product Launch,Email,2024-04-04,Medium Prescriber,Italy,2024-05-01,4106.75
+CAMP5063,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2025-04-19,High Prescriber,Japan,2025-05-07,8853.4
+CAMP5064,NeuroCal,Digital Detailing,Digital Ad,2025-07-28,Medium Prescriber,South Africa,2025-10-11,30544.66
+CAMP5065,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-02-25,Medium Prescriber,UK,2025-01-10,17881.67
+CAMP5066,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-05-16,Low Prescriber,UK,2024-06-24,18085.59
+CAMP5067,CardiaPrime,Peer-to-Peer Education,Digital Ad,2024-05-30,High Prescriber,Brazil,2024-08-12,36500.14
+CAMP5068,CardiaPrime,Digital Detailing,Digital Ad,2025-09-20,Non-Prescriber,Brazil,2025-12-10,45222.2
+CAMP5069,CardiaPrime,Conference Sponsorship,Email,2024-07-20,Medium Prescriber,Australia,2024-09-01,10038.09
+CAMP5070,NeuroCal,Peer-to-Peer Education,Email,2024-09-06,Low Prescriber,Spain,2024-11-20,13333.47
+CAMP5071,ImmunoLyx,Conference Sponsorship,Digital Ad,2025-08-21,Non-Prescriber,South Africa,2025-11-04,32034.31
+CAMP5072,CardiaPrime,Product Launch,Sales Rep Visit,2024-03-14,Key Opinion Leader,Australia,2024-06-05,54462.52
+CAMP5073,NeuroCal,Conference Sponsorship,Email,2024-11-17,Low Prescriber,China,2025-01-26,15508.91
+CAMP5074,ImmunoLyx,Conference Sponsorship,Sales Rep Visit,2025-07-02,Medium Prescriber,France,2025-08-20,23882.7
+CAMP5075,OncoVera,Disease Awareness,Email,2025-09-28,High Prescriber,Canada,2025-10-18,3228.81
+CAMP5076,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2024-06-14,Low Prescriber,South Korea,2024-08-31,37210.34
+CAMP5077,ImmunoLyx,Digital Detailing,Email,2024-03-28,High Prescriber,Canada,2024-01-01,15637.88
+CAMP5078,CardiaPrime,Disease Awareness,webinar,2024-12-03,Low Prescriber,Canada,2025-01-26,21492.93
+CAMP5079,NeuroCal,Conference Sponsorship,Sales Rep Visit,2024-10-17,Medium Prescriber,Saudi Arabia,2024-12-01,26328.49
+CAMP5080,HemaTrix,Product Launch,Digital Ad,2024-03-11,Low Prescriber,Saudi Arabia,2024-04-07,9337.43
+CAMP5081,OncoVera,Digital Detailing,Digital Ad,2024-04-17,Non-Prescriber,USA,2024-06-02,16686.09
+CAMP5082,NeuroCal,Product Launch,Email,2025-05-04,Non-Prescriber,France,2025-06-16,10177.33
+CAMP5083,CardiaPrime,Conference Sponsorship,Digital Ad,2025-08-20,Medium Prescriber,Saudi Arabia,2025-11-14,32839.73
+CAMP5084,NeuroCal,Product Launch,Conference,2024-06-29,High Prescriber,South Korea,2024-07-18,18621.53
+CAMP5085,HemaTrix,Disease Awareness,Email,2024-01-25,Non-Prescriber,Mexico,2024-02-17,4955.81
+CAMP5086,OncoVera,Product Launch,Conference,2024-05-30,Low Prescriber,Canada,2024-08-26,138313.45
+CAMP5087,ImmunoLyx,Disease Awareness,Digital Ad,2024-09-21,Medium Prescriber,UK,2024-10-24,16427.45
+CAMP5088,OncoVera,Peer-to-Peer Education,Conference,2024-07-21,Medium Prescriber,Australia,2024-08-15,35052.64
+CAMP5089,HemaTrix,Digital Detailing,Direct Mail,2025-07-16,High Prescriber,Italy,2025-08-20,10723.27
+CAMP5090,OncoVera,Product Launch,Sales Rep Visit,2025-04-19,Medium Prescriber,China,2025-07-17,38758.64
+CAMP5091,OncoVera,Disease Awareness,Conference,2024-08-07,High Prescriber,USA,2024-09-03,38056.1
+CAMP5092,CardiaPrime,Conference Sponsorship,Email,2025-07-22,Medium Prescriber,Italy,2025-09-21,11872.84
+CAMP5093,ImmunoLyx,Conference Sponsorship,Digital Ad,2024-03-22,Medium Prescriber,France,2024-05-28,21313.3
+CAMP5094,HemaTrix,Disease Awareness,Conference,2024-06-12,Non-Prescriber,Canada,2024-07-31,64575.12
+CAMP5095,CardiaPrime,Digital Detailing,Sales Rep Visit,2024-09-25,Low Prescriber,Italy,2024-12-08,51305.08
+CAMP5096,OncoVera,Peer-to-Peer Education,Digital Ad,2024-07-01,Medium Prescriber,Spain,2024-09-07,31121.91
+CAMP5097,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-06-28,High Prescriber,Australia,2024-07-25,19690.42
+CAMP5098,NeuroCal,Digital Detailing,Digital Ad,2025-08-20,Low Prescriber,UK,2025-09-04,7675.73
+CAMP5099,CardiaPrime,Product Launch,Sales Rep Visit,2025-04-16,Medium Prescriber,China,2025-05-01,10302.16
+CAMP5100,HemaTrix,Disease Awareness,Sales Rep Visit,2024-04-20,High Prescriber,South Africa,2024-07-03,51928.93
+CAMP5101,HemaTrix,Peer-to-Peer Education,Email,2025-10-31,Low Prescriber,China,2025-11-19,3994.73
+CAMP5102,HemaTrix,Digital Detailing,Sales Rep Visit,2024-02-14,Medium Prescriber,Mexico,2024-03-23,25851.96
+CAMP5103,HemaTrix,Peer-to-Peer Education,Sales Rep Visit,2025-07-03,Medium Prescriber,Brazil,2025-09-21,52742.99
+CAMP5104,OncoVera,Peer-to-Peer Education,Conference,2025-06-15,Low Prescriber,UK,2025-07-21,52095.58
+CAMP5105,OncoVera,Product Launch,Sales Rep Visit,2025-08-31,High Prescriber,Australia,2025-11-25,52391.82
+CAMP5106,CardiaPrime,Peer-to-Peer Education,Email,2025-03-06,Medium Prescriber,Japan,2025-04-16,6071.06
+CAMP5107,ImmunoLyx,Disease Awareness,Email,2024-12-23,Medium Prescriber,Mexico,2025-01-30,8641.76
+CAMP5108,HemaTrix,Digital Detailing,Digital Ad,2024-02-28,Key Opinion Leader,Japan,2024-05-16,31841.2
+CAMP5109,OncoVera,Product Launch,Conference,2024-08-11,Low Prescriber,France,2024-10-29,113235.0
+CAMP5110,CardiaPrime,Product Launch,Webinar,2024-07-07,Low Prescriber,Australia,2024-09-01,16327.4
+CAMP5111,HemaTrix,Digital Detailing,Sales Rep Visit,2024-02-28,Low Prescriber,South Korea,2024-04-21,34953.66
+CAMP5112,ImmunoLyx,Disease Awareness,Webinar,2024-01-08,Non-Prescriber,France,2024-02-13,16591.42
+CAMP5113,HemaTrix,Peer-to-Peer Education,Email,2025-06-29,Medium Prescriber,Italy,2025-04-28,13902.97
+CAMP5114,NeuroCal,Peer-to-Peer Education,Webinar,2025-02-09,High Prescriber,Spain,2025-03-02,7933.57
+CAMP5115,HemaTrix,Disease Awareness,Webinar,2025-09-05,High Prescriber,China,2025-09-25,7315.03
+CAMP5116,NeuroCal,Conference Sponsorship,Email,2025-05-20,Low Prescriber,Brazil,2025-04-16,6303.39
+CAMP5117,ImmunoLyx,Digital Detailing,Sales Rep Visit,2024-01-21,Medium Prescriber,Saudi Arabia,2024-03-09,22492.8
+CAMP5118,NeuroCal,Disease Awareness,Sales Rep Visit,2025-01-18,Low Prescriber,France,2025-04-02,38792.73
+CAMP5119,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2025-02-15,Medium Prescriber,USA,2025-05-13,38066.4
+CAMP5120,CardiaPrime,Digital Detailing,conference,2024-10-31,High Prescriber,USA,2025-01-20,147009.42
+CAMP5121,NeuroCal,Digital Detailing,Webinar,2024-11-05,Low Prescriber,South Korea,2024-12-18,14303.35
+CAMP5122,HemaTrix,Peer-to-Peer Education,Sales Rep Visit,2024-08-18,Medium Prescriber,Spain,2024-11-07,49965.0
+CAMP5123,HemaTrix,Disease Awareness,Sales Rep Visit,2024-08-23,Non-Prescriber,France,2024-09-14,16447.41
+CAMP5124,CardiaPrime,Conference Sponsorship,Direct Mail,2025-10-24,Medium Prescriber,Brazil,2025-11-23,7085.99
+CAMP5125,OncoVera,Digital Detailing,Direct Mail,2025-08-02,High Prescriber,USA,2025-09-27,10901.52
+CAMP5126,ImmunoLyx,Digital Detailing,Digital Ad,2024-02-15,Non-Prescriber,UK,2024-04-25,30075.24
+CAMP5127,OncoVera,Digital Detailing,Sales Rep Visit,2024-08-09,Non-Prescriber,Spain,2024-09-04,13908.23
+CAMP5128,OncoVera,Disease Awareness,Direct Mail,2024-06-04,Medium Prescriber,Brazil,2024-08-13,18671.37
+CAMP5129,CardiaPrime,Digital Detailing,Email,2024-04-04,Key Opinion Leader,Germany,2024-05-13,6290.51
+CAMP5130,CardiaPrime,Peer-to-Peer Education,Conference,2025-08-31,Key Opinion Leader,South Korea,2025-11-13,119505.26
+CAMP5131,NeuroCal,Peer-to-Peer Education,Sales Rep Visit,2024-03-23,Medium Prescriber,Germany,2024-06-06,55102.91
+CAMP5132,NeuroCal,Product Launch,Email,2024-09-01,Low Prescriber,Japan,2024-10-03,5320.54
+CAMP5133,NeuroCal,Digital Detailing,Email,2025-07-28,Medium Prescriber,USA,2025-09-09,6075.34
+CAMP5134,NeuroCal,Conference Sponsorship,Sales Rep Visit,2024-01-10,Key Opinion Leader,Japan,2024-02-05,16567.61
+CAMP5135,NeuroCal,Product Launch,Email,2024-03-29,Low Prescriber,Germany,2024-05-30,10499.75
+CAMP5136,HemaTrix,Digital Detailing,Webinar,2025-11-07,Non-Prescriber,USA,2026-01-10,22907.53
+CAMP5137,CardiaPrime,Digital Detailing,Webinar,2024-11-21,Medium Prescriber,South Africa,2024-12-13,8388.72
+CAMP5138,ImmunoLyx,Disease Awareness,Digital Ad,2024-10-12,High Prescriber,South Korea,2024-11-23,18394.51
+CAMP5139,ImmunoLyx,Disease Awareness,email,2024-08-02,Medium Prescriber,Australia,2024-08-23,5029.87
+CAMP5140,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2024-03-12,Low Prescriber,UK,2024-06-09,38753.77
+CAMP5141,ImmunoLyx,Product Launch,Digital Ad,2024-07-26,Medium Prescriber,South Africa,2024-08-23,11388.68
+CAMP5142,ImmunoLyx,Product Launch,Sales Rep Visit,2024-05-18,Medium Prescriber,USA,2024-08-08,60132.09
+CAMP5143,HemaTrix,Product Launch,Email,2025-01-13,Medium Prescriber,Brazil,2025-03-01,6646.1
+CAMP5144,CardiaPrime,Peer-to-Peer Education,Email,2025-10-02,High Prescriber,Germany,2025-12-06,
+CAMP5145,NeuroCal,Conference Sponsorship,Sales Rep Visit,2025-02-05,Medium Prescriber,France,2025-04-09,47424.61
+CAMP5146,NeuroCal,Conference Sponsorship,Digital Ad,2025-09-03,Medium Prescriber,Germany,2025-11-22,30089.88
+CAMP5147,NeuroCal,Conference Sponsorship,Email,2025-06-06,Low Prescriber,China,2025-06-24,2572.5
+CAMP5148,CardiaPrime,Product Launch,Digital Ad,2024-12-05,Medium Prescriber,Italy,2024-12-27,10507.37
+CAMP5149,CardiaPrime,Digital Detailing,Sales Rep Visit,2024-06-24,Non-Prescriber,South Korea,2024-07-12,7327.52
+CAMP5150,HemaTrix,Product Launch,Digital Ad,2024-12-22,Medium Prescriber,South Africa,2025-01-31,20160.19
+CAMP5151,HemaTrix,Digital Detailing,Webinar,2025-01-12,Medium Prescriber,Spain,2025-03-13,20341.03
+CAMP5152,NeuroCal,Disease Awareness,Digital Ad,2024-11-11,Low Prescriber,China,2025-01-25,38276.28
+CAMP5153,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-10-23,High Prescriber,China,2025-12-20,23167.93
+CAMP5154,NeuroCal,Conference Sponsorship,Email,2024-03-15,High Prescriber,Japan,2024-06-02,18732.91
+CAMP5155,HemaTrix,Product Launch,Email,2024-04-08,Medium Prescriber,Spain,2024-05-14,5692.2
+CAMP5156,NeuroCal,Product Launch,Email,2024-09-21,Key Opinion Leader,Brazil,2024-12-04,15080.15
+CAMP5157,HemaTrix,Disease Awareness,Digital Ad,2024-03-23,Medium Prescriber,Germany,2024-05-18,33887.82
+CAMP5158,OncoVera,Digital Detailing,Sales Rep Visit,2025-08-04,Low Prescriber,South Africa,2025-09-21,26148.44
+CAMP5159,ImmunoLyx,Conference Sponsorship,Email,2024-08-15,Low Prescriber,Italy,2024-09-27,6214.92
+CAMP5160,OncoVera,Peer-to-Peer Education,Webinar,2025-11-14,Low Prescriber,Spain,2026-02-02,19943.14
+CAMP5161,NeuroCal,Digital Detailing,Email,2024-05-10,Low Prescriber,Canada,2024-06-02,5618.59
+CAMP5162,NeuroCal,Digital Detailing,Email,2024-01-10,Low Prescriber,Saudi Arabia,2024-03-19,15144.32
+CAMP5163,CardiaPrime,Conference Sponsorship,Webinar,2025-07-21,Low Prescriber,China,2025-09-06,21044.51
+CAMP5164,ImmunoLyx,Peer-to-Peer Education,Email,2025-06-28,Medium Prescriber,France,2025-09-14,16490.01
+CAMP5165,HemaTrix,Conference Sponsorship,Webinar,2024-08-31,Low Prescriber,France,2024-09-19,5951.52
+CAMP5166,NeuroCal,Conference Sponsorship,Sales Rep Visit,2024-08-13,Medium Prescriber,South Africa,2024-11-04,36248.48
+CAMP5167,HemaTrix,Product Launch,Sales Rep Visit,2024-08-15,Low Prescriber,UK,2024-10-10,42016.02
+CAMP5168,HemaTrix,Peer-to-Peer Education,Email,2024-09-01,Medium Prescriber,UK,2024-09-30,5375.87
+CAMP5169,HemaTrix,Digital Detailing,Email,2025-03-19,Medium Prescriber,USA,2025-06-03,13207.87
+CAMP5170,OncoVera,Conference Sponsorship,Digital Ad,2025-09-06,High Prescriber,South Korea,2025-11-23,38287.75
+CAMP5171,HemaTrix,Disease Awareness,Email,2025-04-05,Low Prescriber,Saudi Arabia,2025-04-23,2478.69
+CAMP5172,CardiaPrime,Peer-to-Peer Education,Email,2025-01-16,Low Prescriber,Germany,2025-02-23,6191.08
+CAMP5173,OncoVera,Disease Awareness,Email,2024-07-10,Low Prescriber,France,2024-08-19,8152.98
+CAMP5174,OncoVera,Digital Detailing,Sales Rep Visit,2025-09-30,High Prescriber,Mexico,2025-11-24,23530.41
+CAMP5175,NeuroCal,Peer-to-Peer Education,Email,2025-06-05,Non-Prescriber,Germany,2025-08-12,115280.16
+CAMP5176,ImmunoLyx,Product Launch,Direct Mail,2025-07-31,Key Opinion Leader,Saudi Arabia,2025-09-08,9164.23
+CAMP5177,ImmunoLyx,Peer-to-Peer Education,Email,2024-06-06,Non-Prescriber,China,2024-07-05,5858.88
+CAMP5178,NeuroCal,Digital Detailing,Email,2024-09-12,Low Prescriber,Brazil,2024-10-23,6056.35
+CAMP5179,ImmunoLyx,Product Launch,Digital Ad,2025-06-30,High Prescriber,China,2025-08-12,13820.38
+CAMP5180,HemaTrix,Digital Detailing,Email,2025-05-20,High Prescriber,Canada,2025-07-17,14135.06
+CAMP5181,CardiaPrime,Peer-to-Peer Education,Webinar,2024-06-15,Medium Prescriber,UK,2024-07-17,7671.95
+CAMP5182,HemaTrix,Digital Detailing,Sales Rep Visit,2024-01-22,Non-Prescriber,USA,2024-02-17,10131.86
+CAMP5183,ImmunoLyx,Peer-to-Peer Education,Email,2024-03-07,Non-Prescriber,UK,2024-06-03,14492.05
+CAMP5184,ImmunoLyx,Product Launch,Digital Ad,2025-09-03,High Prescriber,Germany,2025-10-09,13691.48
+CAMP5185,CardiaPrime,Peer-to-Peer Education,Sales Rep Visit,2025-09-03,Medium Prescriber,Spain,2025-09-30,
+CAMP5186,OncoVera,Digital Detailing,Webinar,2025-08-09,High Prescriber,UK,2025-11-04,38452.44
+CAMP5187,OncoVera,Digital Detailing,Webinar,2024-01-17,Medium Prescriber,France,2024-02-22,12441.3
+CAMP5188,CardiaPrime,Digital Detailing,Email,2025-10-20,Non-Prescriber,Canada,2025-12-12,11695.91
+CAMP5189,OncoVera,Disease Awareness,Digital Ad,2024-09-11,Non-Prescriber,Saudi Arabia,2024-11-27,45736.59
+CAMP5190,ImmunoLyx,Disease Awareness,Sales Rep Visit,2024-07-06,Medium Prescriber,UK,2024-09-16,33303.19
+CAMP5191,OncoVera,Disease Awareness,Direct Mail,2024-11-23,High Prescriber,Australia,2024-12-26,7640.0
+CAMP5192,ImmunoLyx,Conference Sponsorship,Sales Rep Visit,2025-01-14,Medium Prescriber,Australia,2025-02-28,28736.22
+CAMP5193,NeuroCal,Peer-to-Peer Education,Digital Ad,2024-12-11,Medium Prescriber,Germany,2025-01-17,15331.46
+CAMP5194,HemaTrix,Disease Awareness,Email,2024-08-27,Non-Prescriber,France,2024-10-25,12773.65
+CAMP5195,OncoVera,Digital Detailing,Email,2025-04-17,Low Prescriber,South Africa,2025-05-18,6578.73
+CAMP5196,NeuroCal,Digital Detailing,Direct Mail,2024-11-02,Medium Prescriber,Germany,2025-01-02,13484.61
+CAMP5197,OncoVera,Disease Awareness,Webinar,2024-06-24,Key Opinion Leader,Australia,2024-07-21,6854.11
+CAMP5198,NeuroCal,Disease Awareness,Digital Ad,2024-11-08,Non-Prescriber,Saudi Arabia,2025-01-14,21085.59
+CAMP5199,CardiaPrime,Digital Detailing,Webinar,2025-06-27,Low Prescriber,Germany,2025-07-31,10863.51
+CAMP5200,NeuroCal,Disease Awareness,Email,2024-11-30,Medium Prescriber,Japan,2024-12-18,2423.83
+CAMP5201,ImmunoLyx,Conference Sponsorship,Digital Ad,2025-01-13,Medium Prescriber,Brazil,2025-02-26,24388.46
+CAMP5202,CardiaPrime,Conference Sponsorship,Digital Ad,2025-09-25,Key Opinion Leader,Canada,2025-12-14,33209.89
+CAMP5203,CardiaPrime,Conference Sponsorship,Digital Ad,2025-06-23,High Prescriber,Mexico,2025-09-03,37320.6
+CAMP5204,ImmunoLyx,Product Launch,Digital Ad,2024-11-28,Key Opinion Leader,Australia,2025-01-24,23875.79
+CAMP5205,OncoVera,Conference Sponsorship,Sales Rep Visit,2024-05-19,Low Prescriber,Canada,2024-08-04,53778.38
+CAMP5206,CardiaPrime,Digital Detailing,Sales Rep Visit,2024-10-11,Low Prescriber,Australia,2024-12-05,484692.60000000003
+CAMP5207,OncoVera,Product Launch,digital ad,2024-12-08,Low Prescriber,South Korea,2025-01-28,29155.22
+CAMP5208,HemaTrix,Digital Detailing,Sales Rep Visit,2024-09-25,High Prescriber,Australia,2024-10-15,11545.91
+CAMP5209,NeuroCal,Digital Detailing,Direct Mail,2024-07-04,High Prescriber,Australia,2024-09-14,12140.26
+CAMP5210,NeuroCal,Disease Awareness,Webinar,2024-04-19,Low Prescriber,Saudi Arabia,2024-07-10,26245.41
+CAMP5211,ImmunoLyx,Peer-to-Peer Education,Email,2024-02-04,Medium Prescriber,Brazil,2024-04-27,14713.05
+CAMP5212,ImmunoLyx,Conference Sponsorship,Sales Rep Visit,2024-08-09,Non-Prescriber,Saudi Arabia,2024-10-10,47263.9
+CAMP5213,NeuroCal,Peer-to-Peer Education,Webinar,2025-09-13,Medium Prescriber,UK,2025-10-07,8766.78
+CAMP5214,HemaTrix,Peer-to-Peer Education,Webinar,2025-05-28,Medium Prescriber,France,2025-06-12,5742.96
+CAMP5215,ImmunoLyx,Disease Awareness,Sales Rep Visit,2024-04-08,Medium Prescriber,USA,2024-05-18,27720.06
+CAMP5216,HemaTrix,Peer-to-Peer Education,Direct Mail,2025-09-22,Low Prescriber,Italy,2025-10-21,7074.34
+CAMP5217,ImmunoLyx,Conference Sponsorship,Webinar,2024-01-10,Key Opinion Leader,Spain,2024-03-27,28719.44
+CAMP5218,CardiaPrime,Product Launch,Webinar,2025-08-07,Non-Prescriber,France,2025-10-25,22955.54
+CAMP5219,OncoVera,Digital Detailing,Digital Ad,2024-07-27,Low Prescriber,South Africa,2024-09-27,20424.36
+CAMP5220,NeuroCal,Conference Sponsorship,Digital Ad,2025-09-27,Non-Prescriber,Mexico,2025-10-26,15530.73
+CAMP5221,OncoVera,Disease Awareness,Email,2024-02-07,Non-Prescriber,Australia,2024-05-03,19785.03
+CAMP5222,NeuroCal,Product Launch,Digital Ad,2024-04-03,High Prescriber,Australia,2024-06-07,28553.78
+CAMP5223,ImmunoLyx,Disease Awareness,Sales Rep Visit,2024-08-20,Low Prescriber,Canada,2024-11-14,51802.58
+CAMP5224,OncoVera,Conference Sponsorship,Direct Mail,2024-06-11,Medium Prescriber,USA,2024-06-29,3660.4
+CAMP5225,HemaTrix,Digital Detailing,Digital Ad,2025-10-13,Medium Prescriber,Italy,2025-12-01,22107.81
+CAMP5226,ImmunoLyx,Peer-to-Peer Education,Sales Rep Visit,2024-08-29,Key Opinion Leader,USA,2024-09-18,9402.48
+CAMP5227,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-11-12,Non-Prescriber,Spain,2026-01-25,40516.51
+CAMP5228,OncoVera,Disease Awareness,Direct Mail,2024-04-07,Non-Prescriber,Mexico,2024-05-19,9747.16
+CAMP5229,OncoVera,Product Launch,Sales Rep Visit,2025-01-17,Low Prescriber,USA,2025-04-07,48133.76
+CAMP5230,CardiaPrime,Digital Detailing,Webinar,2025-08-01,Medium Prescriber,South Africa,2025-09-13,10405.45
+CAMP5231,NeuroCal,Disease Awareness,Conference,2024-10-15,Low Prescriber,Spain,2024-12-07,80254.64
+CAMP5232,ImmunoLyx,Digital Detailing,Conference,2025-09-07,Low Prescriber,Spain,2025-10-21,49389.07
+CAMP5233,CardiaPrime,Disease Awareness,Digital Ad,2024-05-20,Low Prescriber,China,2024-07-20,26253.76
+CAMP5234,HemaTrix,Product Launch,Sales Rep Visit,2024-07-21,High Prescriber,China,2024-08-09,10438.4
+CAMP5235,ImmunoLyx,Conference Sponsorship,Webinar,2025-05-02,High Prescriber,South Africa,2025-07-16,25352.82
+CAMP5236,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-02-07,Low Prescriber,Saudi Arabia,2025-03-21,16038.5
+CAMP5237,CardiaPrime,Digital Detailing,Direct Mail,2025-02-20,High Prescriber,Mexico,2025-03-14,6331.49
+CAMP5238,OncoVera,Digital Detailing,Digital Ad,2024-11-01,Low Prescriber,Italy,2025-01-07,29762.74
+CAMP5239,OncoVera,Product Launch,Conference,2024-05-16,High Prescriber,Germany,2024-06-09,36111.81
+CAMP5240,OncoVera,Digital Detailing,Webinar,2025-09-09,Non-Prescriber,Australia,2025-10-11,12050.73
+CAMP5241,ImmunoLyx,Conference Sponsorship,Conference,2024-08-04,Non-Prescriber,Mexico,2024-05-09,130487.16
+CAMP5242,NeuroCal,Conference Sponsorship,Email,2025-09-16,Medium Prescriber,Germany,2025-10-04,3492.87
+CAMP5243,ImmunoLyx,Product Launch,Sales Rep Visit,2024-04-25,High Prescriber,South Korea,2024-07-17,58830.31
+CAMP5244,OncoVera,Disease Awareness,Digital Ad,2024-05-17,Low Prescriber,USA,2024-06-17,17481.69
+CAMP5245,OncoVera,Disease Awareness,Webinar,2025-02-18,Medium Prescriber,Canada,2025-03-24,134912.16
+CAMP5246,ImmunoLyx,Digital Detailing,Sales Rep Visit,2024-06-09,High Prescriber,Italy,2024-07-07,17812.55
+CAMP5247,CardiaPrime,Digital Detailing,Email,2025-09-11,Medium Prescriber,Germany,2025-11-22,9881.35
+CAMP5248,CardiaPrime,Product Launch,Digital Ad,2024-09-04,Non-Prescriber,Italy,2024-11-30,29523.58
+CAMP5249,OncoVera,Conference Sponsorship,Webinar,2024-05-13,High Prescriber,South Korea,2024-06-01,6560.96
+CAMP5250,OncoVera,Product Launch,Sales Rep Visit,2025-06-09,Medium Prescriber,Canada,2025-07-16,27341.82
+CAMP5251,NeuroCal,Disease Awareness,Webinar,2025-08-12,Medium Prescriber,Australia,2025-10-24,28104.99
+CAMP5252,CardiaPrime,Conference Sponsorship,Sales Rep Visit,2024-09-27,Low Prescriber,France,2024-11-07,26614.73
+CAMP5253,NeuroCal,Digital Detailing,Digital Ad,2024-08-12,Key Opinion Leader,Canada,2024-11-07,31334.36
+CAMP5254,OncoVera,Disease Awareness,Webinar,2024-04-30,Low Prescriber,China,2024-06-05,12207.76
+CAMP5255,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2025-04-07,High Prescriber,Spain,2025-06-05,32140.37
+CAMP5256,NeuroCal,Disease Awareness,Digital Ad,2024-08-27,Low Prescriber,Saudi Arabia,2024-10-16,27735.22
+CAMP5257,NeuroCal,Conference Sponsorship,Conference,2024-01-21,Low Prescriber,Mexico,2024-02-17,28673.17
+CAMP5258,OncoVera,Conference Sponsorship,Email,2025-03-23,Medium Prescriber,USA,2025-05-23,11684.17
+CAMP5259,HemaTrix,Product Launch,Sales Rep Visit,2024-11-24,Low Prescriber,Saudi Arabia,2025-02-16,62437.48
+CAMP5260,OncoVera,Conference Sponsorship,Webinar,2025-03-23,Low Prescriber,Australia,2025-05-11,21637.12
+CAMP5261,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-08-27,Low Prescriber,France,2025-11-08,42068.63
+CAMP5262,OncoVera,Peer-to-Peer Education,Email,2024-09-11,Medium Prescriber,France,2024-11-17,11464.32
+CAMP5263,ImmunoLyx,Conference Sponsorship,Webinar,2024-06-10,Low Prescriber,Italy,2024-08-25,34422.19
+CAMP5264,OncoVera,Digital Detailing,Email,2024-10-29,High Prescriber,Italy,2024-12-29,13704.24
+CAMP5265,HemaTrix,Conference Sponsorship,Direct Mail,2024-07-06,Low Prescriber,UK,2024-08-10,10078.44
+CAMP5266,CardiaPrime,Digital Detailing,Digital Ad,2025-09-15,Medium Prescriber,Spain,2025-11-10,33665.9
+CAMP5267,OncoVera,Conference Sponsorship,Direct Mail,2024-01-30,Low Prescriber,France,2024-03-24,16270.81
+CAMP5268,NeuroCal,Disease Awareness,Conference,2025-03-11,High Prescriber,Germany,2025-04-10,34721.82
+CAMP5269,CardiaPrime,Conference Sponsorship,Digital Ad,2024-11-10,High Prescriber,USA,2025-01-25,26663.55
+CAMP5270,CardiaPrime,Disease Awareness,Conference,2025-01-22,Low Prescriber,Italy,2025-02-22,48922.65
+CAMP5271,HemaTrix,Digital Detailing,Sales Rep Visit,2025-11-10,High Prescriber,Japan,2026-02-03,51672.91
+CAMP5272,NeuroCal,Conference Sponsorship,Digital Ad,2025-04-24,High Prescriber,Saudi Arabia,2025-05-10,6607.63
+CAMP5273,ImmunoLyx,Digital Detailing,Digital Ad,2025-08-30,Non-Prescriber,Japan,2025-11-05,35111.41
+CAMP5274,OncoVera,Peer-to-Peer Education,Digital Ad,2024-05-14,High Prescriber,France,2024-06-10,8920.77
+CAMP5275,ImmunoLyx,Product Launch,Digital Ad,2024-02-07,Medium Prescriber,Japan,2024-03-25,15312.51
+CAMP5276,NeuroCal,Digital Detailing,Direct Mail,2024-10-14,Non-Prescriber,Italy,2024-10-28,2949.39
+CAMP5277,CardiaPrime,Disease Awareness,Sales Rep Visit,2024-03-09,Key Opinion Leader,Brazil,2024-05-09,28320.69
+CAMP5278,HemaTrix,Product Launch,Webinar,2024-03-07,Medium Prescriber,South Africa,2024-03-30,9222.92
+CAMP5279,HemaTrix,Conference Sponsorship,Sales Rep Visit,2025-07-21,Low Prescriber,Germany,2025-08-14,18181.54
+CAMP5280,CardiaPrime,Disease Awareness,Email,2024-07-10,Non-Prescriber,Germany,2024-09-27,16335.64
+CAMP5281,HemaTrix,Product Launch,Direct Mail,2024-04-29,Low Prescriber,South Africa,2024-05-15,4118.57
+CAMP5282,ImmunoLyx,Product Launch,Direct Mail,2025-02-04,Non-Prescriber,France,2025-03-04,4384.28
+CAMP5283,CardiaPrime,Digital Detailing,Conference,2025-02-03,Key Opinion Leader,Italy,2025-04-16,101625.01
+CAMP5284,OncoVera,Conference Sponsorship,Digital Ad,2025-06-06,High Prescriber,Australia,2025-08-22,522356.04
+CAMP5285,OncoVera,Conference Sponsorship,Webinar,2025-10-19,Low Prescriber,UK,2025-12-18,23157.69
+CAMP5286,NeuroCal,Conference Sponsorship,Digital Ad,2024-01-14,Low Prescriber,South Africa,2024-01-29,5729.65
+CAMP5287,CardiaPrime,Digital Detailing,Direct Mail,2025-06-29,Low Prescriber,Mexico,2025-08-11,12364.25
+CAMP5288,ImmunoLyx,Digital Detailing,Email,2025-08-20,Low Prescriber,Spain,2025-10-10,12467.24
+CAMP5289,CardiaPrime,Conference Sponsorship,Email,2025-04-13,Non-Prescriber,UK,2025-05-01,2864.94
+CAMP5290,CardiaPrime,Product Launch,Webinar,2024-06-02,Medium Prescriber,Australia,2024-06-21,5351.45
+CAMP5291,ImmunoLyx,Conference Sponsorship,Digital Ad,2024-06-18,Non-Prescriber,Saudi Arabia,2024-07-06,7495.75
+CAMP5292,HemaTrix,Digital Detailing,Email,2025-11-09,Low Prescriber,Italy,2025-12-04,3307.6
+CAMP5293,ImmunoLyx,Conference Sponsorship,Email,2025-01-20,Medium Prescriber,Mexico,2025-02-06,3963.35
+CAMP5294,CardiaPrime,Digital Detailing,Webinar,2025-11-27,Medium Prescriber,Australia,2026-01-03,16656.29
+CAMP5295,CardiaPrime,Conference Sponsorship,Conference,2024-11-01,Low Prescriber,Canada,2024-12-09,57927.81
+CAMP5296,CardiaPrime,Product Launch,Direct Mail,2025-09-16,Low Prescriber,Australia,2025-10-25,10703.63
+CAMP5297,CardiaPrime,Product Launch,Digital Ad,2025-10-17,Low Prescriber,China,2025-12-24,35301.23
+CAMP5298,NeuroCal,Digital Detailing,Sales Rep Visit,2024-11-13,Low Prescriber,France,2025-01-11,31602.63
+CAMP5299,HemaTrix,Digital Detailing,Email,2024-12-19,Medium Prescriber,Mexico,2025-02-16,11982.82
+CAMP5300,CardiaPrime,Disease Awareness,Sales Rep Visit,2024-07-29,Non-Prescriber,Brazil,2024-09-23,39990.97
+CAMP5301,NeuroCal,Peer-to-Peer Education,Email,2025-11-24,Low Prescriber,South Korea,2026-02-05,16442.0
+CAMP5302,CardiaPrime,Disease Awareness,Webinar,2025-03-30,High Prescriber,Brazil,2025-05-15,11603.35
+CAMP5303,HemaTrix,Digital Detailing,Webinar,2025-10-28,Low Prescriber,Saudi Arabia,2025-12-01,11603.3
+CAMP5304,HemaTrix,Digital Detailing,Webinar,2024-07-10,High Prescriber,Saudi Arabia,2024-08-29,16302.08
+CAMP5305,ImmunoLyx,Conference Sponsorship,Email,2025-08-15,Low Prescriber,Germany,2025-09-09,5450.69
+CAMP5306,NeuroCal,Disease Awareness,Sales Rep Visit,2024-11-30,Low Prescriber,Canada,2025-01-03,19851.53
+CAMP5307,HemaTrix,Peer-to-Peer Education,Email,2025-07-14,Low Prescriber,Italy,2025-08-09,4367.03
+CAMP5308,OncoVera,Disease Awareness,Conference,2025-07-20,Low Prescriber,Italy,2025-09-04,
+CAMP5309,CardiaPrime,Product Launch,Digital Ad,2024-03-07,Low Prescriber,Italy,2024-05-29,38051.07
+CAMP5310,HemaTrix,Product Launch,Sales Rep Visit,2025-09-18,Medium Prescriber,South Korea,2025-12-16,43493.15
+CAMP5311,NeuroCal,Disease Awareness,Digital Ad,2024-04-21,Low Prescriber,Canada,2024-07-04,43521.6
+CAMP5312,NeuroCal,Disease Awareness,Direct Mail,2025-11-01,Non-Prescriber,Saudi Arabia,2025-12-14,7445.05
+CAMP5313,NeuroCal,Digital Detailing,webinar,2024-04-16,Medium Prescriber,Spain,2024-06-05,11877.69
+CAMP5314,ImmunoLyx,Conference Sponsorship,Conference,2024-01-26,Medium Prescriber,Spain,2024-02-24,30961.86
+CAMP5315,CardiaPrime,Product Launch,Webinar,2025-09-13,Low Prescriber,UK,2025-11-10,15747.97
+CAMP5316,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-03-06,High Prescriber,Brazil,2024-05-29,50242.71
+CAMP5317,NeuroCal,Conference Sponsorship,Email,2025-02-17,Non-Prescriber,Spain,2025-03-03,2830.88
+CAMP5318,CardiaPrime,Disease Awareness,Email,2025-09-04,Medium Prescriber,Spain,2025-11-09,11897.93
+CAMP5319,NeuroCal,Product Launch,Digital Ad,2025-05-14,Low Prescriber,Australia,2025-06-24,15359.87
+CAMP5320,NeuroCal,Disease Awareness,Email,2024-01-01,Low Prescriber,South Africa,2024-03-07,9299.06
+CAMP5321,OncoVera,Product Launch,Conference,2025-08-04,High Prescriber,Mexico,2025-09-30,79382.48
+CAMP5322,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-10-23,Low Prescriber,France,2026-01-11,38963.13
+CAMP5323,NeuroCal,Conference Sponsorship,Direct Mail,2025-04-03,Low Prescriber,South Africa,2025-05-25,10547.6
+CAMP5324,ImmunoLyx,Peer-to-Peer Education,Conference,2025-01-03,Medium Prescriber,Saudi Arabia,2025-01-26,26198.78
+CAMP5325,NeuroCal,Peer-to-Peer Education,Email,2024-05-21,Non-Prescriber,Saudi Arabia,2024-07-24,8606.32
+CAMP5326,CardiaPrime,Conference Sponsorship,Conference,2024-01-14,Low Prescriber,Australia,2024-02-10,25861.36
+CAMP5327,HemaTrix,Conference Sponsorship,Sales Rep Visit,2025-04-12,Low Prescriber,Italy,2025-05-01,8170.16
+CAMP5328,NeuroCal,Peer-to-Peer Education,Direct Mail,2025-06-14,Non-Prescriber,China,2025-08-05,14091.49
+CAMP5329,ImmunoLyx,Disease Awareness,Conference,2025-02-13,High Prescriber,Australia,2025-04-15,76519.46
+CAMP5330,ImmunoLyx,Conference Sponsorship,Sales Rep Visit,2024-05-29,Low Prescriber,Spain,2024-07-06,15182.97
+CAMP5331,NeuroCal,Peer-to-Peer Education,Conference,2024-11-28,Low Prescriber,Spain,2025-01-13,64750.56
+CAMP5332,CardiaPrime,Peer-to-Peer Education,Sales Rep Visit,2024-03-14,Non-Prescriber,China,2024-06-10,52567.64
+CAMP5333,NeuroCal,Peer-to-Peer Education,Sales Rep Visit,2025-03-13,Medium Prescriber,Canada,2025-06-01,44448.1
+CAMP5334,ImmunoLyx,Disease Awareness,Digital Ad,2025-01-17,Non-Prescriber,Saudi Arabia,2025-04-05,26952.57
+CAMP5335,NeuroCal,Digital Detailing,Email,2024-12-16,Low Prescriber,Spain,2025-02-07,11574.98
+CAMP5336,ImmunoLyx,Digital Detailing,Conference,2024-09-22,High Prescriber,Canada,2024-10-30,59906.09
+CAMP5337,HemaTrix,Conference Sponsorship,Email,2025-10-18,Key Opinion Leader,China,2025-12-27,12149.64
+CAMP5338,NeuroCal,Digital Detailing,Digital Ad,2025-10-06,Medium Prescriber,Japan,2025-11-20,19331.41
+CAMP5339,OncoVera,Product Launch,Direct Mail,2025-02-08,Low Prescriber,Mexico,2025-04-08,10608.92
+CAMP5340,NeuroCal,Conference Sponsorship,Digital Ad,2025-02-26,Medium Prescriber,Mexico,2025-03-15,9274.33
+CAMP5341,ImmunoLyx,Conference Sponsorship,Digital Ad,2025-10-21,Non-Prescriber,Germany,2025-11-26,17915.23
+CAMP5342,CardiaPrime,Peer-to-Peer Education,Direct Mail,2024-03-19,Medium Prescriber,Mexico,2024-06-15,14863.31
+CAMP5343,ImmunoLyx,Product Launch,Email,2024-11-04,Key Opinion Leader,USA,2024-12-09,6002.23
+CAMP5344,HemaTrix,Digital Detailing,Email,2024-02-02,Non-Prescriber,USA,2024-03-19,10896.83
+CAMP5345,CardiaPrime,Conference Sponsorship,Sales Rep Visit,2025-03-03,Medium Prescriber,Australia,2025-04-26,30499.87
+CAMP5346,OncoVera,Product Launch,Email,2025-11-20,Low Prescriber,Saudi Arabia,2026-02-03,12365.99
+CAMP5347,OncoVera,Disease Awareness,Direct Mail,2024-11-30,High Prescriber,Germany,2025-01-20,13040.69
+CAMP5348,HemaTrix,Disease Awareness,Email,2025-03-30,Medium Prescriber,France,2025-06-07,10329.52
+CAMP5349,HemaTrix,Peer-to-Peer Education,Sales Rep Visit,2025-02-15,Medium Prescriber,Japan,2025-05-02,45036.86
+CAMP5350,HemaTrix,Product Launch,Webinar,2025-04-14,Non-Prescriber,Spain,2025-07-12,34670.42
+CAMP5351,HemaTrix,Conference Sponsorship,Email,2025-05-29,High Prescriber,France,2025-08-05,15696.39
+CAMP5352,NeuroCal,Disease Awareness,Email,2025-07-18,Low Prescriber,Canada,2025-09-20,13479.86
+CAMP5353,ImmunoLyx,Disease Awareness,Webinar,2024-04-30,Low Prescriber,Japan,2024-07-17,25196.26
+CAMP5354,NeuroCal,Digital Detailing,Email,2024-05-29,Medium Prescriber,South Korea,2024-08-07,15399.5
+CAMP5355,CardiaPrime,Digital Detailing,Direct Mail,2024-06-01,Non-Prescriber,UK,2024-07-11,11812.27
+CAMP5356,OncoVera,Product Launch,Email,2025-10-08,High Prescriber,Mexico,2025-12-17,12872.96
+CAMP5357,OncoVera,Digital Detailing,Email,2024-09-12,Non-Prescriber,Australia,2024-11-19,
+CAMP5358,CardiaPrime,Product Launch,Digital Ad,2025-07-27,Non-Prescriber,Italy,2025-10-20,49739.83
+CAMP5359,OncoVera,Conference Sponsorship,Sales Rep Visit,2024-03-03,Medium Prescriber,Brazil,2024-03-20,7704.87
+CAMP5360,HemaTrix,Conference Sponsorship,Digital Ad,2024-10-19,Medium Prescriber,China,2025-01-05,27332.17
+CAMP5361,HemaTrix,Conference Sponsorship,Digital Ad,2024-03-08,Key Opinion Leader,South Korea,2024-05-16,
+CAMP5362,HemaTrix,Digital Detailing,Direct Mail,2024-08-12,Medium Prescriber,Canada,2024-10-17,14167.83
+CAMP5363,CardiaPrime,Digital Detailing,Digital Ad,2025-10-10,Medium Prescriber,UK,2025-12-06,31908.95
+CAMP5364,ImmunoLyx,Peer-to-Peer Education,Email,2025-03-29,Non-Prescriber,South Africa,2025-04-27,5013.41
+CAMP5365,CardiaPrime,Disease Awareness,Sales Rep Visit,2025-07-11,Medium Prescriber,Saudi Arabia,2025-08-16,14683.5
+CAMP5366,ImmunoLyx,Conference Sponsorship,Sales Rep Visit,2025-08-29,Low Prescriber,South Africa,2025-10-12,27993.12
+CAMP5367,OncoVera,Digital Detailing,Sales Rep Visit,2024-10-16,Low Prescriber,Spain,2024-11-26,26646.69
+CAMP5368,OncoVera,Disease Awareness,Webinar,2024-09-03,Low Prescriber,China,2024-11-05,26669.05
+CAMP5369,OncoVera,Conference Sponsorship,Email,2024-11-11,High Prescriber,South Africa,2024-12-10,5048.35
+CAMP5370,ImmunoLyx,Conference Sponsorship,Digital Ad,2024-10-18,High Prescriber,Canada,2024-12-11,18245.99
+CAMP5371,OncoVera,Disease Awareness,Email,2025-04-24,High Prescriber,USA,2025-05-16,4251.94
+CAMP5372,CardiaPrime,Disease Awareness,Email,2024-08-01,High Prescriber,China,2024-08-16,2092.53
+CAMP5373,ImmunoLyx,Digital Detailing,Webinar,2025-07-13,Medium Prescriber,Australia,2025-09-07,13289.78
+CAMP5374,HemaTrix,Disease Awareness,Digital Ad,2025-08-27,Low Prescriber,Australia,2025-11-14,524563.5599999999
+CAMP5375,ImmunoLyx,Disease Awareness,Digital Ad,2025-06-01,High Prescriber,China,2025-08-02,27070.23
+CAMP5376,CardiaPrime,Digital Detailing,Sales Rep Visit,2024-07-11,Low Prescriber,Spain,2024-08-14,20163.96
+CAMP5377,CardiaPrime,Conference Sponsorship,Digital Ad,2025-09-06,Medium Prescriber,Canada,2025-10-08,16554.59
+CAMP5378,CardiaPrime,Disease Awareness,Email,2025-03-09,Low Prescriber,Mexico,2025-05-18,12204.51
+CAMP5379,OncoVera,Peer-to-Peer Education,Sales Rep Visit,2024-03-14,Low Prescriber,Canada,2024-05-26,29840.46
+CAMP5380,HemaTrix,Product Launch,Email,2024-03-14,High Prescriber,China,2024-04-15,4988.7
+CAMP5381,HemaTrix,Disease Awareness,Sales Rep Visit,2025-09-16,Medium Prescriber,South Africa,2025-12-02,35763.88
+CAMP5382,NeuroCal,Disease Awareness,Direct Mail,2025-10-25,Medium Prescriber,Japan,2025-12-12,14764.54
+CAMP5383,CardiaPrime,Product Launch,Email,2024-09-19,Low Prescriber,Canada,2024-11-04,9957.7
+CAMP5384,OncoVera,Peer-to-Peer Education,Conference,2024-03-26,Low Prescriber,Saudi Arabia,2024-06-14,108382.4
+CAMP5385,ImmunoLyx,Conference Sponsorship,Digital Ad,2024-02-27,Non-Prescriber,Japan,2024-04-28,20180.35
+CAMP5386,OncoVera,Peer-to-Peer Education,Digital Ad,2025-10-22,High Prescriber,Mexico,2026-01-03,25342.21
+CAMP5387,CardiaPrime,Product Launch,Email,2025-02-20,Non-Prescriber,Brazil,2025-04-19,13085.11
+CAMP5388,OncoVera,Disease Awareness,Email,2024-10-07,Low Prescriber,Saudi Arabia,2025-01-03,21304.83
+CAMP5389,CardiaPrime,Conference Sponsorship,Email,2025-08-29,Medium Prescriber,USA,2025-11-18,10396.01
+CAMP5390,ImmunoLyx,Peer-to-Peer Education,Email,2024-07-26,Medium Prescriber,Japan,2024-10-15,19256.8
+CAMP5391,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2024-05-22,High Prescriber,South Korea,2024-06-19,12026.24
+CAMP5392,HemaTrix,Conference Sponsorship,Sales Rep Visit,2025-02-16,Low Prescriber,China,2025-05-12,40117.3
+CAMP5393,NeuroCal,Peer-to-Peer Education,Digital Ad,2025-08-17,Non-Prescriber,South Africa,2025-09-14,9601.67
+CAMP5394,OncoVera,Product Launch,Webinar,2024-02-21,High Prescriber,UK,2024-03-28,14882.69
+CAMP5395,NeuroCal,Conference Sponsorship,Email,2024-01-17,Medium Prescriber,USA,2024-03-30,13344.24
+CAMP5396,OncoVera,Product Launch,Digital Ad,2025-02-22,High Prescriber,South Africa,2025-03-21,15392.36
+CAMP5397,HemaTrix,Conference Sponsorship,Conference,2025-02-27,High Prescriber,Canada,2025-03-14,17166.2
+CAMP5398,HemaTrix,Product Launch,Email,2024-07-19,Non-Prescriber,Japan,2024-09-13,11697.75
+CAMP5399,ImmunoLyx,Disease Awareness,Direct Mail,2025-02-21,Medium Prescriber,Canada,2025-05-16,14610.12
+CAMP5400,ImmunoLyx,Disease Awareness,Webinar,2025-03-17,High Prescriber,Brazil,2025-04-15,7373.98
+CAMP5401,ImmunoLyx,Peer-to-Peer Education,Conference,2025-05-16,Non-Prescriber,Spain,2025-06-26,43371.43
+CAMP5402,OncoVera,Conference Sponsorship,Email,2024-03-22,Medium Prescriber,Italy,2024-05-06,10129.85
+CAMP5403,NeuroCal,Conference Sponsorship,Sales Rep Visit,2025-10-01,Key Opinion Leader,Australia,2025-12-24,
+CAMP5404,NeuroCal,Product Launch,Direct Mail,2024-03-20,Low Prescriber,UK,2024-04-04,2720.58
+CAMP5405,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2024-07-07,Medium Prescriber,South Africa,2024-09-30,36619.53
+CAMP5406,HemaTrix,Peer-to-Peer Education,Email,2025-05-14,Low Prescriber,France,2025-04-24,4389.62
+CAMP5407,NeuroCal,Conference Sponsorship,Digital Ad,2024-06-04,Low Prescriber,Italy,2024-07-25,20399.37
+CAMP5408,HemaTrix,Disease Awareness,Webinar,2024-06-08,Medium Prescriber,UK,2024-08-08,27345.99
+CAMP5409,ImmunoLyx,Conference Sponsorship,Digital Ad,2025-08-16,High Prescriber,South Korea,2025-11-10,51226.26
+CAMP5410,OncoVera,Conference Sponsorship,Digital Ad,2024-02-13,Non-Prescriber,USA,2024-02-28,7246.87
+CAMP5411,CardiaPrime,Digital Detailing,Webinar,2024-06-10,High Prescriber,Canada,2024-08-04,20943.67
+CAMP5412,NeuroCal,Product Launch,Direct Mail,2025-12-16,Non-Prescriber,Italy,2025-10-22,14144.2
+CAMP5413,ImmunoLyx,Product Launch,Sales Rep Visit,2025-09-27,High Prescriber,Brazil,2025-10-30,16150.35
+CAMP5414,ImmunoLyx,Digital Detailing,Webinar,2025-05-24,Low Prescriber,USA,2025-06-12,6052.92
+CAMP5415,NeuroCal,Peer-to-Peer Education,Webinar,2025-05-27,Low Prescriber,China,2025-06-20,6361.27
+CAMP5416,CardiaPrime,Product Launch,Direct Mail,2025-11-25,Medium Prescriber,Canada,2026-02-15,24552.8
+CAMP5417,OncoVera,Peer-to-Peer Education,Digital Ad,2024-07-26,Medium Prescriber,USA,2024-10-21,46658.86
+CAMP5418,NeuroCal,Disease Awareness,Webinar,2024-04-06,Low Prescriber,Mexico,2024-05-29,12939.94
+CAMP5419,OncoVera,Peer-to-Peer Education,Webinar,2024-01-21,Medium Prescriber,Spain,2024-03-10,17714.66
+CAMP5420,ImmunoLyx,Product Launch,Email,2024-12-20,Low Prescriber,Saudi Arabia,2025-02-22,10696.84
+CAMP5421,NeuroCal,Peer-to-Peer Education,Email,2025-05-19,Medium Prescriber,UK,2025-07-18,13554.15
+CAMP5422,OncoVera,Disease Awareness,Email,2025-02-07,Low Prescriber,France,2025-03-09,5016.85
+CAMP5423,HemaTrix,Digital Detailing,Sales Rep Visit,2024-08-10,High Prescriber,Japan,2024-09-18,24936.28
+CAMP5424,HemaTrix,Product Launch,Email,2025-02-03,High Prescriber,Saudi Arabia,2025-04-10,9574.61
+CAMP5425,HemaTrix,Disease Awareness,Email,2025-04-06,Medium Prescriber,Japan,2025-06-06,11832.69
+CAMP5426,OncoVera,Conference Sponsorship,Conference,2025-07-13,Medium Prescriber,Germany,2025-08-22,48305.07
+CAMP5427,HemaTrix,Digital Detailing,Email,2024-02-01,Non-Prescriber,South Korea,2024-03-31,8552.87
+CAMP5428,ImmunoLyx,Digital Detailing,Digital Ad,2025-05-03,Medium Prescriber,USA,2025-07-22,40301.56
+CAMP5429,OncoVera,Product Launch,Email,2024-10-14,Medium Prescriber,Spain,2024-11-15,6525.43
+CAMP5430,ImmunoLyx,Disease Awareness,Sales Rep Visit,2025-03-12,Low Prescriber,South Korea,2025-06-05,65560.86
+CAMP5431,CardiaPrime,Conference Sponsorship,Conference,2025-01-14,High Prescriber,USA,2025-04-02,121510.92
+CAMP5432,OncoVera,Disease Awareness,Email,2025-03-12,Non-Prescriber,Italy,2025-06-04,15844.22
+CAMP5433,HemaTrix,Peer-to-Peer Education,Digital Ad,2024-05-09,Medium Prescriber,Spain,2024-06-27,29156.84
+CAMP5434,HemaTrix,Product Launch,Sales Rep Visit,2025-03-16,Non-Prescriber,South Korea,2025-06-04,56879.85
+CAMP5435,CardiaPrime,Peer-to-Peer Education,Webinar,2025-05-07,Medium Prescriber,Japan,2025-07-01,19875.58
+CAMP5436,NeuroCal,Peer-to-Peer Education,Direct Mail,2024-09-01,Medium Prescriber,Saudi Arabia,2024-11-20,
+CAMP5437,CardiaPrime,Digital Detailing,Digital Ad,2024-02-21,Low Prescriber,Germany,2024-05-13,
+CAMP5438,HemaTrix,Digital Detailing,Digital Ad,2024-08-17,Low Prescriber,Germany,2024-10-18,31192.58
+CAMP5439,HemaTrix,Peer-to-Peer Education,Webinar,2025-04-09,Low Prescriber,France,2025-05-29,19994.09
+CAMP5440,NeuroCal,Disease Awareness,Webinar,2024-07-04,Medium Prescriber,Canada,2024-09-01,14959.95
+CAMP5441,CardiaPrime,Product Launch,Conference,2024-06-10,Medium Prescriber,Canada,2024-08-18,110658.88
+CAMP5442,ImmunoLyx,Product Launch,Email,2024-07-17,Medium Prescriber,Mexico,2024-10-01,11961.08
+CAMP5443,CardiaPrime,Disease Awareness,Sales Rep Visit,2025-02-04,High Prescriber,Mexico,2025-03-19,18654.27
+CAMP5444,ImmunoLyx,Peer-to-Peer Education,Digital Ad,2025-04-16,High Prescriber,UK,2025-07-01,43734.33
+CAMP5445,HemaTrix,Product Launch,Conference,2025-03-31,Low Prescriber,Germany,2025-06-28,140481.61
+CAMP5446,HemaTrix,Digital Detailing,Digital Ad,2025-06-28,Low Prescriber,Brazil,2025-08-06,17078.45
+CAMP5447,CardiaPrime,Conference Sponsorship,Digital Ad,2025-02-16,Non-Prescriber,France,2025-03-24,16031.87
+CAMP5448,HemaTrix,Digital Detailing,Direct Mail,2025-06-14,Low Prescriber,Saudi Arabia,2025-07-17,6145.2
+CAMP5449,NeuroCal,Disease Awareness,Sales Rep Visit,2024-04-30,Medium Prescriber,USA,2024-06-28,23163.59
+CAMP5450,OncoVera,Conference Sponsorship,email,2024-03-09,High Prescriber,France,2024-04-22,7388.49
+CAMP5451,ImmunoLyx,Product Launch,Digital Ad,2024-10-19,Non-Prescriber,South Korea,2025-01-07,28582.76
+CAMP5452,HemaTrix,Product Launch,Email,2025-09-26,Medium Prescriber,Mexico,2025-10-30,6015.48
+CAMP5453,ImmunoLyx,Conference Sponsorship,Email,2025-02-13,Low Prescriber,Canada,2025-04-18,14605.4
+CAMP5454,CardiaPrime,Product Launch,Conference,2024-10-06,Medium Prescriber,USA,2024-11-27,54102.75
+CAMP5455,NeuroCal,Conference Sponsorship,Digital Ad,2025-07-19,Medium Prescriber,Japan,2025-10-03,25813.91
+CAMP5456,ImmunoLyx,Peer-to-Peer Education,Conference,2025-06-16,Low Prescriber,China,2025-09-06,145574.22
+CAMP5457,HemaTrix,Disease Awareness,Sales Rep Visit,2025-08-31,Low Prescriber,Brazil,2025-10-03,22395.96
+CAMP5458,OncoVera,Digital Detailing,Direct Mail,2025-10-11,Non-Prescriber,Saudi Arabia,2025-11-16,5897.19
+CAMP5459,NeuroCal,Conference Sponsorship,Digital Ad,2025-07-07,Medium Prescriber,Spain,2025-08-31,18472.65
+CAMP5460,CardiaPrime,Conference Sponsorship,Conference,2025-02-22,Medium Prescriber,UK,2025-05-19,135243.25
+CAMP5461,HemaTrix,Peer-to-Peer Education,Sales Rep Visit,2024-01-28,High Prescriber,Germany,2024-02-13,8526.59
+CAMP5462,NeuroCal,Digital Detailing,Sales Rep Visit,2025-01-30,Medium Prescriber,Germany,2025-03-11,26820.47
+CAMP5463,HemaTrix,Peer-to-Peer Education,Email,2025-07-23,Non-Prescriber,France,2025-10-18,15205.56
+CAMP5464,CardiaPrime,Peer-to-Peer Education,Digital Ad,2025-11-06,Medium Prescriber,South Africa,2025-09-30,22651.41
+CAMP5465,CardiaPrime,Disease Awareness,Digital Ad,2025-03-03,Low Prescriber,Canada,2025-03-25,11597.34
+CAMP5466,OncoVera,Product Launch,Digital Ad,2024-05-23,Non-Prescriber,Mexico,2024-06-07,4884.21
+CAMP5467,NeuroCal,Digital Detailing,Sales Rep Visit,2024-04-02,High Prescriber,Mexico,2024-04-21,9830.93
+CAMP5468,OncoVera,Peer-to-Peer Education,digital ad,2024-02-04,Medium Prescriber,UK,2024-04-28,40862.24
+CAMP5469,OncoVera,Product Launch,digital ad,2025-08-26,Medium Prescriber,Mexico,2025-09-29,12078.49
+CAMP5470,OncoVera,Product Launch,Digital Ad,2025-04-14,High Prescriber,Brazil,2025-05-26,13099.6
+CAMP5471,ImmunoLyx,Product Launch,Direct Mail,2025-06-09,Key Opinion Leader,Saudi Arabia,2025-07-05,4365.2
+CAMP5472,CardiaPrime,Product Launch,Digital Ad,2024-11-10,Medium Prescriber,Saudi Arabia,2025-01-31,38885.65
+CAMP5473,OncoVera,Disease Awareness,Webinar,2025-04-28,Medium Prescriber,Saudi Arabia,2025-06-22,20947.27
+CAMP5474,ImmunoLyx,Disease Awareness,Digital Ad,2025-01-10,Low Prescriber,Brazil,2025-01-24,4760.2
+CAMP5475,ImmunoLyx,Peer-to-Peer Education,Webinar,2025-10-17,Low Prescriber,Spain,2025-11-19,12821.71
+CAMP5476,ImmunoLyx,Product Launch,Sales Rep Visit,2025-05-02,Medium Prescriber,South Korea,2025-06-27,35217.37
+CAMP5477,OncoVera,Peer-to-Peer Education,Digital Ad,2025-05-10,High Prescriber,Italy,2025-05-24,8449.33
+CAMP5478,ImmunoLyx,Conference Sponsorship,Webinar,2025-01-10,High Prescriber,Brazil,2025-03-04,22763.02
+CAMP5479,OncoVera,Disease Awareness,Email,2025-05-05,Medium Prescriber,Mexico,2025-05-25,4836.51
+CAMP5046,CardiaPrime,Disease Awareness,Webinar,2025-03-15,Low Prescriber,Canada,2025-06-11,35899.27
+CAMP5215,ImmunoLyx,Disease Awareness,Sales Rep Visit,2024-04-08,Medium Prescriber,USA,2024-05-18,27720.06
+CAMP5148,CardiaPrime,Product Launch,Digital Ad,2024-12-05,Medium Prescriber,Italy,2024-12-27,10507.37
+CAMP5193,NeuroCal,Peer-to-Peer Education,Digital Ad,2024-12-11,Medium Prescriber,Germany,2025-01-17,15331.46
